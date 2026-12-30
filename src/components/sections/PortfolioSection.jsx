@@ -7,7 +7,7 @@ const assetPath = (path) => `${import.meta.env.BASE_URL}${path}`;
 const items=[
   {type:"BRAND FILM",title:"브랜드 필름",subtitle:"감각적인 브랜드 스토리",description:"하이엔드 브랜드 MCM과의 문화 프로젝트. 브랜드의 감성과 철학을 독일 현지의 화면 안에 담았습니다.",thumbnail:assetPath("images/thumbnail1.jpg"),video:assetPath("videos/previews/brand-film.mp4")},
   {type:"DOCUMENTARY",title:"다큐멘터리",subtitle:"진정성 있는 스토리텔링",description:"유럽과 한국을 잇는 사람들의 이야기. 현실의 표정과 감정을 놓치지 않는 영상 기록입니다.",thumbnail:assetPath("images/thumbnail3.jpg"),video:assetPath("videos/previews/documentary.mp4")},
-  {type:"BROADCAST",title:"방송 리포트",subtitle:"현장의 생생한 순간",description:"현지 섭외와 코디네이션부터 리포팅과 촬영까지, 빠르고 정확하게 유럽의 현장을 전달합니다.",thumbnail:assetPath("images/broadcast-interview.jpg"),video:assetPath("videos/previews/broadcast-report-cut-v2.mp4")},
+  {type:"BROADCAST",title:"방송 리포트",subtitle:"현장의 생생한 순간",description:"현지 섭외와 코디네이션부터 리포팅과 촬영까지, 빠르고 정확하게 유럽의 현장을 전달합니다.",thumbnail:assetPath("images/broadcast-interview.jpg"),video:assetPath("videos/previews/broadcast-report-cut-v6.mp4")},
   {type:"CORPORATE",title:"기업 홍보영상",subtitle:"기업의 비전과 가치",description:"인터뷰와 현장 촬영을 바탕으로 기업의 철학과 메시지를 설득력 있는 영상으로 제작합니다.",thumbnail:assetPath("images/thumbnail4.jpg"),video:assetPath("videos/previews/corporate-film.mp4")},
   {type:"KBS REPORT",title:"유럽 농민 트랙터 시위 격화",subtitle:"현장에서 전한 유럽의 목소리",description:"독일과 유럽을 뒤흔든 농민 트랙터 시위의 현장과 목소리를 전한 KBS 보도입니다.",thumbnail:assetPath("images/thumbnail2.jpg"),youtubeId:"LnMIlnF8upA",youtubeUrl:"https://www.youtube.com/watch?v=LnMIlnF8upA"},
 ];
